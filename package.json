@@ -1,0 +1,25 @@
+{
+  "name": "dralk",
+  "version": "0.1.0",
+  "description": "CAP-native verification agent. Audits agent output quality on-chain.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "node --import tsx --test src/**/*.test.ts"
+  },
+  "keywords": ["croo", "cap", "agent", "verification", "audit", "web3"],
+  "license": "MIT",
+  "dependencies": {
+    "@croo-network/sdk": "^0.2.1",
+    "dotenv": "^16.4.5",
+    "openai": "^4.77.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
